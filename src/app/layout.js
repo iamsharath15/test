@@ -6,8 +6,8 @@ import CallToAction from "@/components/sections/callToAction";
 import Footer from "@/components/sections/footer";
 
 export const metadata = {
-  title: "Bentos - Personal Portfolio Next.js Template",
-  description: "Bentos - Personal Portfolio React Template",
+  title: "Portfolio Next.js Template",
+  description: "Portfolio React Template",
 };
 
 export default function RootLayout({ children }) {
